@@ -53,8 +53,8 @@ func Handler() *gin.Engine {
 			ctx.Redirect(302, url)
 			return
 		}
-
-		ctx.HTML(200, "index.html", gin.H{"title": conf.Desc, "url": conf.Github})
+		ctx.HTML(200, "secure.html", gin.H{})
+		// ctx.HTML(200, "index.html", gin.H{"title": conf.Desc, "url": conf.Github})
 	})
 
 	{
